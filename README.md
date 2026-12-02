@@ -187,7 +187,7 @@ npm run dev
 
 ## 🧪 Testing
 
-Run the automated backend test suite (testing health, paths, modules, notes, quiz generation, leaderboard, and token verification):
+Run the automated backend test suite (testing health, paths, modules, notes, quiz generation, leaderboard and token verification):
 ```bash
 npm test
 ```
