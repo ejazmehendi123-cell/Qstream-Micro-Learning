@@ -217,7 +217,7 @@ docker-compose down
 
 ## ☸️ Kubernetes Deployment
 
-Deploy Qstream AI to any standard Kubernetes cluster (EKS, GKE, AKS, or Minikube):
+Deploy Qstream AI to any standard Kubernetes cluster (EKS, GKE, AKS or Minikube):
 
 ```bash
 # 1. Create namespace
